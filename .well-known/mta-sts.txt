@@ -1,5 +1,5 @@
 version: STSv1
-mode: testing
+mode: enforce
 mx: filter.onlinespamfilter.nl
 mx: filter.onlinespamfilter.com
 max_age: 86400
